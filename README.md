@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lukemin-dev/gyumin-archive/main/profile/banner-dark.png"><img src="https://raw.githubusercontent.com/lukemin-dev/gyumin-archive/main/profile/banner-light.png" width="100%" alt="이규민 (Gyumin Lee, イ・ギュミン). 전남대학교 컴퓨터공학과, 2027년 2월 졸업 예정"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lukemin-dev/gyumin-archive/main/profile/banner-dark.png"><img src="https://raw.githubusercontent.com/lukemin-dev/gyumin-archive/main/profile/banner-light.png" width="100%" alt="이규민 (Gyumin Lee, イ・ギュミン). 컴퓨터공학 전공, 2027년 2월 졸업 예정"></picture>
 
 [포트폴리오](https://gyumin-archive.vercel.app) · [이력서](https://gyumin-archive.vercel.app/resume) · [English](https://gyumin-archive.vercel.app/en) · [日本語](https://gyumin-archive.vercel.app/jp) · [lgmlgm227@naver.com](mailto:lgmlgm227@naver.com)
 
